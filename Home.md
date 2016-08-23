@@ -58,7 +58,7 @@ Design and implement a software tool for keeping track of issues in a VERILAB so
 
   id_test      -         long 
 
-  test_type    -         string (MANUAL, AUTOMATIC)
+  type    -         string (MANUAL, AUTOMATIC)
 
   test_description -     string
 
