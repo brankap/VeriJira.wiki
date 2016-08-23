@@ -12,7 +12,7 @@ Design and implement a software tool for keeping track of issues in a VERILAB so
 
   last_name   -          string
 
-  role        -          string (DEVELOPER, TESTER, PROJECT_LEADER)
+  role        -          string (DEVELOPER, TESTER, PROJECT_LEADER, ADMIN)
 
 **_project_**
 
